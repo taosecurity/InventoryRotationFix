@@ -21,11 +21,11 @@ VERSION=$(sed -n 's/^ *"version": *"\([0-9.]*\)".*/\1/p' sfmod.json | head -1)
 
 SMB="${SF_MOD_BUILD:-$(command -v sf-mod-build || true)}"
 [ -n "$SMB" ] || { echo "sf-mod-build not found: install it (see https://github.com/taosecurity/sf-mod-build) or set SF_MOD_BUILD"; exit 1; }
-SFMC="${SF_MOD_CHECK:-$(command -v sf-mod-check || true)}"
 GAME=()
 [ -z "${GAME_DIR:-}" ] || GAME=(--game "$GAME_DIR")
+# Without SF_MOD_CHECK, sf-mod-build looks for sf-mod-check on PATH by itself.
 CHECKER=()
-[ -z "$SFMC" ] || CHECKER=(--checker "$SFMC")
+[ -z "${SF_MOD_CHECK:-}" ] || CHECKER=(--checker "$SF_MOD_CHECK")
 
 mkdir -p .build
 "$SMB" build ${GAME[@]+"${GAME[@]}"} ${CHECKER[@]+"${CHECKER[@]}"} --log .build/sf-mod-build.log

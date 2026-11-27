@@ -6,5 +6,5 @@
 4. **Build.** In Git Bash, in the repo folder, run `./build.sh`. Set `SF_MOD_BUILD` or `SF_MOD_CHECK` to a program that isn't on PATH, and `GAME_DIR` to the Starfield folder when it isn't in the default Steam folder.
 5. **Outputs.** `dist/InventoryRotationFix.esm` (the plugin), `release/InventoryRotationFix-<version>.zip` (the plugin, README, FEATURES and LICENSE), and the build log `.build/sf-mod-build.log`. The version comes from `sfmod.json`.
 6. **Exit codes.** `build.sh` exits 0 when every step passed and non-zero when a step failed; the failing step is named in the output and the log.
-7. **Builder by itself.** `dotnet run -c Release --project tools/builder -- "<Starfield Data folder>" <output folder>` writes only the plugin. It exits 2 on wrong arguments.
+7. **Builder by itself.** `dotnet run -c Release --project tools/builder -- "<Starfield Data folder>" <output folder>` writes only the plugin. It exits 2 when it isn't given exactly two arguments. The first must be the game's `Data` folder (the one that holds `Starfield.esm`), not the Starfield folder above it.
 8. **Limits.** The build never writes to the game folder, and it uploads nothing. Mutagen is pinned to 0.54.4; don't change the pin without testing the plugin in game.
