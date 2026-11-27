@@ -21,7 +21,7 @@ The plugin holds one record, which sets the game setting `fMinRotateRads` to 0. 
 
 Rotation speed still depends on frame rate. If it feels slow, raise `f3DMouseHorizontalRotationSpeed` and `f3DMouseVerticalRotationSpeed` under `[Interface]` in `StarfieldCustom.ini` (the default for both is about 7.16).
 
-You can install `InventoryRotationFix-1.1.0.zip` with Vortex, MO2, another mod manager, or manually. Load order doesn't matter, and it's safe to add to or remove from an existing save. To try it first for one session, type `SetGS fMinRotateRads 0` in the console.
+You can install `InventoryRotationFix-1.1.0.zip` with Vortex, MO2, another mod manager, or manually. Load order doesn't matter unless another mod also sets `fMinRotateRads`; then the one that loads last wins. It's safe to add to or remove from an existing save. To try it first for one session, type `SetGS fMinRotateRads 0` in the console.
 
 ### Adding to or removing from a save
 
