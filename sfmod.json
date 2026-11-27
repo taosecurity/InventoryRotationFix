@@ -1,0 +1,13 @@
+{
+  "plugin": "InventoryRotationFix.esm",
+  "version": "1.1.0",
+  "builder": { "project": "tools/builder", "args": ["{data}", "{dist}"] },
+  "zip": {
+    "folder": "release",
+    "files": {
+      "README.md": "README-{name}.md",
+      "FEATURES-InventoryRotationFix.md": "FEATURES-{name}.md",
+      "LICENSE": "LICENSE-{name}.txt"
+    }
+  }
+}
