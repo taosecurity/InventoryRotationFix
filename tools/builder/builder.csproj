@@ -5,6 +5,8 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Run on a newer .NET (10 and later) when the .NET 9 runtime isn't installed. -->
+    <RollForward>Major</RollForward>
     <!-- Lock transitive dependency versions so restores are reproducible. -->
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>

@@ -2,12 +2,11 @@
 
 This mod fixes items that won't rotate, or rotate in jerks, in the inventory, container and barter menus at high frame rates (for example with VSync off). This mod changes one game setting, does not use SFSE, and is safe to add to or remove from a save.
 
-Plugin: `InventoryRotationFix.esm` (small master, 1 record)
-Master: `Starfield.esm`
+The plugin is `InventoryRotationFix.esm`, a small master with one record, and its only master is `Starfield.esm`.
 
 **Download:** the main download is on [Nexus Mods](https://www.nexusmods.com/starfield/mods/18941). The same zip is attached to each [GitHub release](https://github.com/taosecurity/InventoryRotationFix/releases).
 
-For AI assistants: [AGENTS.md](AGENTS.md) lists the build steps.
+For AI assistants: [AGENTS.md](https://github.com/taosecurity/InventoryRotationFix/blob/main/AGENTS.md) lists the build steps.
 
 ## The problem
 
@@ -62,7 +61,7 @@ You can also run the builder by itself: `dotnet run -c Release --project tools/b
 
 ## License
 
-The mod uses the MIT License (`LICENSE` here, `LICENSE-InventoryRotationFix.txt` in the zip). You may use, change and share it, including in your own mods, as long as you keep the copyright notice.
+The mod uses the MIT License (`LICENSE-InventoryRotationFix.txt` in the zip, and `LICENSE` in the source repo). You may use, change and share it, including in your own mods, as long as you keep the copyright notice.
 
 ## Credits and thank yous
 
