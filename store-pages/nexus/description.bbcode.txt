@@ -1,0 +1,33 @@
+This mod lets you rotate weapons and other items in the inventory, container and barter menus at any frame rate.
+
+[size=4][b][color=#d98f40]What it does[/color][/b][/size]
+At higher frame rates (for example with VSync off), most items won't rotate in the inventory preview, but spacesuit pieces still do. With some setups the items rotate in small jerks.
+
+Why? Each frame, the menu turns your mouse or stick movement into a small rotation step, and that step shrinks as the frame rate goes up. The item preview drops any step smaller than the game setting [b]fMinRotateRads[/b] (about 0.6°), so at high frame rates every step is dropped and the item doesn't move. The spacesuit preview turns your character instead and has no such cutoff.
+
+The plugin holds one record, which sets the game setting [b]fMinRotateRads[/b] to 0. Every rotation step is applied, so items rotate smoothly. The setting is read in one place only, the menu item-rotation code.
+
+Rotation speed still depends on frame rate. If it feels slow, raise [b]f3DMouseHorizontalRotationSpeed[/b] and [b]f3DMouseVerticalRotationSpeed[/b] under [b][Interface][/b] in [b]StarfieldCustom.ini[/b] (the default for both is about 7.16).
+
+You can install [b]InventoryRotationFix-1.1.0.zip[/b] with Vortex, MO2, another mod manager, or manually. Load order doesn't matter, unless another mod also sets [b]fMinRotateRads[/b], then the one that loads last wins. It's safe to add to or remove from an existing save. To try it first for one session, type [b]SetGS fMinRotateRads 0[/b] in the console.
+
+It changes one game setting and stores nothing in your save.
+
+[size=4][b][color=#d98f40]Requirements[/color][/b][/size]
+The mod needs only the base game ([b]Starfield.esm[/b]). It doesn't need SFSE.
+
+[size=4][b][color=#d98f40]Tested game version[/color][/b][/size]
+The fix was confirmed working in game on Starfield 1.16.244 (Steam) on two separate systems.
+
+[size=4][b][color=#d98f40]Source code[/color][/b][/size]
+The source is on GitHub at [url=https://github.com/taosecurity/InventoryRotationFix]github.com/taosecurity/InventoryRotationFix[/url]. It holds the Mutagen builder that writes the plugin, the sf-mod-build project file and the build steps. The GitHub release attaches the same zip as this page.
+
+[size=4][b][color=#d98f40]License[/color][/b][/size]
+The mod uses the MIT License ([b]LICENSE-InventoryRotationFix.txt[/b] in the zip). You may use, change and share it, including in your own mods, as long as you keep the copyright notice.
+
+[size=4][b][color=#d98f40]Credits and thank yous[/color][/b][/size]
+[list]
+[*]The Mutagen team's [b][url=https://github.com/Mutagen-Modding/Mutagen]Mutagen[/url][/b] was used to build the plugin.
+[*][b]Bethesda Game Studios[/b] made [url=https://bethesda.net/en/game/starfield]Starfield[/url].
+[*][b][url=https://www.anthropic.com/claude]Claude[/url][/b] (Anthropic's AI model, Claude Opus 5.5, in [url=https://claude.com/claude-code]Claude Code[/url]) helped program and test the mod.
+[/list]
