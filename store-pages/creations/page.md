@@ -4,7 +4,7 @@
 - Content ID: TM_16ec5bb2-fe8e-4e83-8e6d-6000b7ab832c
 - Title: Inventory Rotation Fix
 - Platforms: PC, Xbox and PlayStation
-- Category: UI
+- Categories: UI and Load Order Neutral (Load Order Neutral added 2026-12-01)
 - Version name: 1.1.0
 - Version notes: "1.1.0 Initial release."
 - Upload: the plugin `InventoryRotationFix.esm` alone (a small master with one record), with no archives. It is the same plugin as in the 1.1.0 zip on Nexus Mods and GitHub (SHA-256 c3c2850da791c34a9b7e3a47f17371e407a727ed679476bafd65ea3879a7fa55).
@@ -15,7 +15,7 @@ This mod fixes items that won't rotate, or rotate in jerks, in the inventory, co
 
 ## Full description
 
-The text is in [description.txt](description.txt), exactly as pasted into the Creation Kit's Description box.
+The text is in [description.txt](description.txt), as it reads on the page since 2026-12-01, when GETTING HELP and SOURCE CODE sections were added on the Manage page. The rest is exactly as pasted into the Creation Kit's Description box.
 
 ## Media
 

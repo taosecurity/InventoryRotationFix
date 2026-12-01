@@ -17,10 +17,22 @@ ADDING TO OR REMOVING FROM A SAVE
 It changes one game setting and stores nothing in your save.
 
 PLATFORMS
+
 PC, Xbox and PlayStation. The fix was tested on PC. It is one setting with no scripts or files, so it works the same on every platform, but whether the console versions run at frame rates high enough to show the problem hasn't been tested.
 
 REQUIREMENTS
+
 The mod needs only the base game (Starfield.esm). It doesn't need SFSE.
+
+GETTING HELP
+
+Contact me (taosecurity) via the Nexus Mods page for this mod:
+
+https://www.nexusmods.com/starfield/mods/18941
+
+SOURCE CODE
+
+The source code is on GitHub at https://github.com/taosecurity/InventoryRotationFix
 
 LICENSE
 The mod uses the MIT License (the full text is at https://github.com/taosecurity/InventoryRotationFix/blob/main/LICENSE). You may use, change and share it, including in your own mods, as long as you keep the copyright notice.
